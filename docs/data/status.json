@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T04:53:15+00:00",
+  "generated_at": "2026-12-16T01:00:02+00:00",
   "sites": [
     {
       "id": "aurora",
       "name": "Aurora Innovation",
       "url": "https://aurorainnovation.com/en/service-status/",
-      "checked_at": "2026-12-15T04:53:01+00:00",
+      "checked_at": "2026-12-16T00:59:45+00:00",
       "status": "ok",
       "detail": "Gevonden op de pagina: “no current disturbances”",
       "components": [],
@@ -24,7 +24,7 @@
       "id": "zorgdomein",
       "name": "ZorgDomein",
       "url": "https://zorgdomein.com/actuele-storingen/",
-      "checked_at": "2026-12-15T04:53:03+00:00",
+      "checked_at": "2026-12-16T00:59:48+00:00",
       "status": "ok",
       "detail": "Gevonden op de pagina: “werken naar behoren”",
       "components": [],
@@ -43,20 +43,20 @@
       "id": "lantelcloud",
       "name": "Lantel Cloud",
       "url": "https://status.lantelcloud.nl/",
-      "checked_at": "2026-12-15T04:53:13+00:00",
-      "status": "incident",
-      "detail": "Gevonden op de pagina: “verstoring”",
+      "checked_at": "2026-12-16T00:59:59+00:00",
+      "status": "ok",
+      "detail": "Gevonden op de pagina: “alle systemen operationeel”",
       "components": [],
       "open_incidents": [],
       "method": "text:strict",
       "http_status": 200,
       "text_lengths": {
-        "strict": 6714,
-        "mild": 6714,
-        "raw": 6739
+        "strict": 4419,
+        "mild": 4419,
+        "raw": 4444
       },
-      "match_context": "…tus Op deze pagina vind je de actuele status van onze LanTel Cloud diensten. Op de hoogte gehouden worden van eventuele verstoringen en onderhoud? Meld je aan en je ontvangt email notificaties met de laatste statusupdates. Werkt er iets niet? Laat he…",
-      "excerpt": "LanTel Cloud Status Systemen niet operationeel Bijgewerkt LanTel Cloud Status Op deze pagina vind je de actuele status van onze LanTel Cloud diensten. Op de hoogte gehouden worden van eventuele verstoringen en onderhoud? Meld je aan en je ontvangt email notificaties met de laatste statusupdates. Werkt er iets niet? Laat het ons weten! Let op: De LanTel Wiki is verhuisd! wiki.lantel.nl wordt niet meer gebruikt en onze documentatie is voortaan te vinden op docs.lantel.nl Open incidenten Storing TeleQ | Problemen met inkomende oproepen Onderzoeken | 14.12.2026 | 13:30 GMT+01:00 Momenteel ervaren meerdere klanten problemen met de bereikbaarheid via TeleQ. De volgende problemen kunnen optreden: Keuzemenu's worden niet afgespeeld. Inkomende oproepen worden direct verbroken. Oproepen worden verbroken na het maken van een keuze in het keuzemenu. Ingesproken recepten kunnen niet worden afgeluisterd doordat de audio ontbreekt. Het keuzemenu reageert niet na het maken van een keuze. De problemen lijken voornamelijk voor te komen bij klanten die recent zijn gemigreerd. Wij zijn op de hoogte van de storing en onderzoeken de oorzaak samen met TeleQ. Zodra er meer informatie beschikbaar is, plaatsen wij een update op deze statuspagina. Onze excuses voor het ongemak. Betrokken onderdelen LanTel Hosted: Add-on - Aurora TeleQ Onderhoud Geen onderhoud gemeld. Onderdelen LanTel Connect Operationeel LanTel Hosted Operationeel LanTel Hosted Blue Operationeel LanTel Hosted Move Operationeel LanTel "
+      "match_context": "LanTel Cloud Status Alle systemen operationeel Bijgewerkt LanTel Cloud Status Op deze pagina vind je de actuele status van onze LanTel Cloud diensten. Op de hoogte ge…",
+      "excerpt": "LanTel Cloud Status Alle systemen operationeel Bijgewerkt LanTel Cloud Status Op deze pagina vind je de actuele status van onze LanTel Cloud diensten. Op de hoogte gehouden worden van eventuele verstoringen en onderhoud? Meld je aan en je ontvangt email notificaties met de laatste statusupdates. Werkt er iets niet? Laat het ons weten! Let op: De LanTel Wiki is verhuisd! wiki.lantel.nl wordt niet meer gebruikt en onze documentatie is voortaan te vinden op docs.lantel.nl Onderhoud Geen onderhoud gemeld. Onderdelen LanTel Connect Operationeel LanTel Hosted Operationeel LanTel Hosted Blue Operationeel LanTel Hosted Move Operationeel LanTel Hosted Teams OC ? Operationeel LanTel Hosted Wave Operationeel Fax Diensten ? Operationeel Add-on - Aurora TeleQ Operationeel Add-on - CTI ? Operationeel Add-on - Hosted Teams Attendant Console Operationeel Add-on - Hosted Teams Contact Center Operationeel Add-on - Microsoft Teams bellen DR ? Operationeel LanTel Mobile Operationeel LanTel Service Operationeel LanTel Wiki Operationeel LanTel SIP Operationeel Via Operator Connect E-Fax, Faxen over IP Integratie met HIS/CRM applicaties Bellen met Microsoft Teams via LanTel Hosted Wave/Move/Flow. Direct Routing Incident geschiedenis Storing TeleQ | Problemen met inkomende oproepen Gesloten | 14.12.2026 | 16:30 GMT+01:00 Momenteel ervaren meerdere klanten problemen met de bereikbaarheid via TeleQ. De volgende problemen kunnen optreden: Keuzemenu's worden niet afgespeeld. Inkomende oproepen worden di"
     }
   ]
 }
