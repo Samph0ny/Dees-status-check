@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T03:46:09+00:00",
+  "generated_at": "2026-12-22T11:17:26+00:00",
   "sites": [
     {
       "id": "aurora",
       "name": "Aurora Innovation",
       "url": "https://aurorainnovation.com/en/service-status/",
-      "checked_at": "2026-12-22T03:45:52+00:00",
+      "checked_at": "2026-12-22T11:17:10+00:00",
       "status": "ok",
       "detail": "Gevonden op de pagina: “no current disturbances”",
       "components": [],
@@ -13,9 +13,9 @@
       "method": "text:strict",
       "http_status": 200,
       "text_lengths": {
-        "strict": 10632,
-        "mild": 10705,
-        "raw": 13602
+        "strict": 10728,
+        "mild": 10801,
+        "raw": 13698
       },
       "match_context": "Service Status Current service information Press the “+” to expand and view the ongoing disturbances. No current disturbances No current disturbances FAQ – Aurora Innovation’s New Status Page Frequently asked questions about operational informat…",
       "excerpt": "Service Status Current service information Press the “+” to expand and view the ongoing disturbances. No current disturbances No current disturbances FAQ – Aurora Innovation’s New Status Page Frequently asked questions about operational information, planned maintenance and subscriptions for Aurora Innovation’s status page. About the Status Page What is Aurora Innovation’s status page? Aurora Innovation’s status page is a website where you can find current information about operational status, ongoing incidents and planned maintenance affecting Aurora Innovation’s services. You can also subscribe to automatic notifications to stay up to date on the services you use. Visit Aurora Innovation’s new status page: https://status.aurorainnovation.com/ Where can I find Aurora Innovation’s status page? You can access Aurora Innovation’s new status page at https://status.aurorainnovation.com/. From 15 February 2027, this will be our platform for communicating operational information, ongoing incidents and planned maintenance. We recommend bookmarking the page and subscribing to updates for the services relevant to your organization. When will Aurora Innovation start using the new status page? Starting 15th February 2027, Aurora Innovation will use the new status page to communicate information about incidents and planned maintenance. Why is Aurora Innovation changing its operational communication? We want to make it easier for our customers to access relevant and up-to-date operational "
@@ -24,7 +24,7 @@
       "id": "zorgdomein",
       "name": "ZorgDomein",
       "url": "https://zorgdomein.com/actuele-storingen/",
-      "checked_at": "2026-12-22T03:45:54+00:00",
+      "checked_at": "2026-12-22T11:17:12+00:00",
       "status": "ok",
       "detail": "Gevonden op de pagina: “werken naar behoren”",
       "components": [],
@@ -43,7 +43,7 @@
       "id": "lantelcloud",
       "name": "Lantel Cloud",
       "url": "https://status.lantelcloud.nl/",
-      "checked_at": "2026-12-22T03:46:05+00:00",
+      "checked_at": "2026-12-22T11:17:23+00:00",
       "status": "ok",
       "detail": "Gevonden op de pagina: “alle systemen operationeel”",
       "components": [],
